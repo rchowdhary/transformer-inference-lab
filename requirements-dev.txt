@@ -1,0 +1,15 @@
+# Recorded package versions from the accepted Windows/Python 3.11.15 run.
+# Not a full transitive lockfile or a verified fresh-install specification.
+# Use an appropriately provisioned environment; no automatic downloads implied.
+# Includes NumPy (a direct test dependency) and recorded supporting packages.
+torch==2.5.1
+transformers==5.17.0
+onnx==1.17.0
+onnxruntime==1.20.1
+protobuf==4.25.5
+pytest==9.1.1
+numpy==2.0.1
+safetensors==0.8.0
+packaging==26.0
+huggingface-hub==1.33.0
+tokenizers==0.23.2

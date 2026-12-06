@@ -1,0 +1,6 @@
+# Test configuration only; no distribution/build metadata is asserted.
+# Controlled assembled-edition verification passed; ordinary invocation remains unverified.
+[tool.pytest.ini_options]
+minversion = "9.1.1"
+testpaths = ["tests"]
+pythonpath = ["src"]

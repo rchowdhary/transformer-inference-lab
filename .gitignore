@@ -1,0 +1,50 @@
+# First-edition draft: convenience exclusions, not a security allowlist.
+# Python and local build/test outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# Local resources and generated experimental artifacts
+/data/
+/models/
+/results/
+/reports/
+/artifacts/
+/cache/
+/.cache/
+*.onnx
+*.onnx.data
+*.safetensors
+*.pt
+*.pth
+*.engine
+*.plan
+
+# Private configuration, evidence, and machine-specific files
+.env
+.env.*
+*.pem
+*.key
+*.log
+junit*.xml
+/private-assessment/
+/private-evidence/
+/verification-workspace/
+*.zip
+.DS_Store
+Thumbs.db
+
+# Additional local verification and temporary output directories
+/test-temp/
+/.onnx-review-*/
+*.bin
+*.ckpt
